@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MobiParking>
+  <MayChu>192.168.1.120,1433</MayChu>
+  <Lane>5</Lane>
+  <LoaiXe_L>D</LoaiXe_L>
+  <LoaiXe_R>M</LoaiXe_R>
+  <VongQuet>200</VongQuet>
+  <TuDongLuu>60,60</TuDongLuu>
+  <LPR>50</LPR>
+  <Speaker>true</Speaker>
+  <Reader>1|2,1,1|1,13,1|2,7,1|1,15,1</Reader>
+  <Barrier>16</Barrier>
+  <Camera_CardModel>4,4,False,2</Camera_CardModel>
+  <GV1>192.168.1.108|admin|zikrok123|37777|1|2</GV1>
+  <GV2>192.168.1.108|admin|zikrok123|37777|3|4</GV2>
+  <GV3>192.168.1.108|admin|zikrok123|37777|2|1</GV3>
+  <GV4>192.168.1.108|admin|zikrok123|37777|4|3</GV4>
+  <Picture>\\192.168.1.120\hinhanh</Picture>
+  <Picture_Spare>\\192.168.1.120\hinhanh</Picture_Spare>
+  <printer>CÔNG TY TNHH NAPOHO</printer>
+</MobiParking>
